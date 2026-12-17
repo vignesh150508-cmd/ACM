@@ -6,31 +6,31 @@ This project investigates the K-Nearest Neighbours (KNN) algorithm using the SIG
 
 ## Dataset
 
-- Dataset: SIGNAL_SHIELD
-- Total records: 7,070
-- Total columns: 18
-- Features: 17
-- Target column: `label`
-- Label 0: Benign traffic
-- Label 1: Suspicious traffic
+ Dataset: SIGNAL_SHIELD
+ Total records: 7,070
+  Total columns: 18
+ Features: 17
+ Target column: label
+Label 0: Benign traffic
+ Label 1: Suspicious traffic
 
 The dataset contains numerical and categorical features related to network traffic.
 
 ## Work Completed
 
-1. **Dataset Exploration:** Examined dataset dimensions, data types, missing values, duplicate records, class distribution, and feature distributions.
-2. **KNN Model:** Built a KNN classification model using preprocessing, feature scaling, and one-hot encoding.
-3. **Distance Metrics:** Compared Euclidean, Manhattan, and Minkowski distance metrics.
-4. **Value of K:** Tested different K values from 1 to 15.
-5. **Model Investigation:** Studied the effects of feature scaling, class distribution, random noise features, and outliers.
-6. **Final Interpretation:** Evaluated the model and discussed its strengths, limitations, and possible improvements.
+1. Dataset Exploration: Examined dataset dimensions, data types, missing values, duplicate records, class distribution, and feature distributions.
+2. KNN Model: Built a KNN classification model using preprocessing, feature scaling, and one-hot encoding.
+3. Distance Metrics:Compared Euclidean, Manhattan, and Minkowski distance metrics.
+4. Value of K: Tested different K values from 1 to 15.
+5. Model Investigation: Studied the effects of feature scaling, class distribution, random noise features, and outliers.
+6. Final Interpretation: Evaluated the model and discussed its strengths, limitations, and possible improvements.
 
 ## Final Model
 
-- Algorithm: K-Nearest Neighbours
-- Distance metric: Manhattan
-- K value: 5
-- Features: Excluded `random_noise_1` and `random_noise_2`
+Algorithm: K-Nearest Neighbours
+ Distance metric: Manhattan
+ K value: 5
+ Features: Excluded random_noise_1 and random_noise_2
 
 ## Final Test Results
 
@@ -44,13 +44,13 @@ The dataset contains numerical and categorical features related to network traff
 
 ## Tools and Libraries
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook / Google Colab
+ Python
+ Pandas
+ NumPy
+ Matplotlib
+ Seaborn
+ Scikit-learn
+ Jupyter Notebook / Google Colab
 
 ## Important Note
 
@@ -60,7 +60,7 @@ Some earlier exploratory experiments reused the test set while comparing model s
 
 ## How to Run
 
-1. Open `task4_knn_investigation.ipynb` in Google Colab or Jupyter Notebook.
+1. Open task4_knn_investigation.ipynb in Google Colab or Jupyter Notebook.
 2. Run the notebook cells from top to bottom.
 3. The dataset is loaded directly from the provided GitHub CSV URL.
 
