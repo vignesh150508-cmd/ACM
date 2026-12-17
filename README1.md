@@ -1,6 +1,6 @@
 # ACM
 tasks
-# AI4I 2020 Machine Failure Prediction
+# AI4I 2020 Machine Failure Prediction.
 
 ## Introduction
 
