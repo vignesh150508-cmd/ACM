@@ -42,10 +42,10 @@ number_diagnoses
 Used to predict time_in_hospital, which represents the number of days a patient stays in the hospital.
 
 The model was evaluated using:
-- MAE
-- MSE
-- RMSE
-- R² Score
+ MAE
+ MSE
+ RMSE
+ R² Score
 
 I also plotted actual vs predicted values and the residual plot to understand the model's performance.
 
@@ -54,15 +54,15 @@ I also plotted actual vs predicted values and the residual plot to understand th
 Used to predict patient readmission.
 
 The target was converted into two classes:
-- 1 – Readmitted (<30)
-- 0 – Not readmitted (NO or >30)
+ 1 – Readmitted (<30)
+ 0 – Not readmitted (NO or >30)
 
 The model was evaluated using:
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
+ Accuracy
+ Precision
+ Recall
+ F1-score
+ ROC-AUC
 
 I also checked the confusion matrix, interpreted the odds ratios and tested different classification thresholds using validation data.
 
@@ -70,17 +70,17 @@ I also checked the confusion matrix, interpreted the odds ratios and tested diff
 
 ## Libraries Used
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
+ Python
+ NumPy
+ Pandas
+ Matplotlib
+ Scikit-learn
 
 ## Files in This Repository
 
-- task2_diabetes_prediction.ipynb – Notebook containing the code, outputs, plots and explanations.
-- README.md – Project details.
-- equirements.txt – Required Python libraries.
+task2_diabetes_prediction.ipynb – Notebook containing the code, outputs, plots and explanations.
+README.md – Project details.
+ equirements.txt – Required Python libraries.
 
 ## How to Run
 
