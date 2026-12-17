@@ -34,13 +34,13 @@ Algorithm: K-Nearest Neighbours
 
 ## Final Test Results
 
-| Metric | Score |
-|---|---:|
-| Accuracy | 88.79% |
-| Precision | 91.26% |
-| Recall | 88.07% |
-| F1-score | 89.64% |
-| ROC-AUC | 95.46% |
+ Metric    Score 
+
+ Accuracy | 88.79% 
+ Precision | 91.26% 
+ Recall | 88.07% 
+ F1-score | 89.64% 
+ ROC-AUC | 95.46% 
 
 ## Tools and Libraries
 
